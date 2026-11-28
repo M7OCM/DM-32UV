@@ -30,7 +30,7 @@ Recent case revisions: new display screen which has a small bezel border; earlie
 
 Many thanks to RA4FHE for his research, experimentation and [OpenDM32](http://infotex58.ru/forum/index.php?topic=1168.msg10585#msg10585)
 
-In the footsteps of RA4FHE, additional developers have been busily creating custom firmware for the DM-32UV - in addition to FM and DMR, new digital modes have been added, these include: M17, P25, NXDN, Fusion and D-Star. Their all in beta development so not all features are available at the time of writing, suffice to say they add additional capabilities such as FM and DMR APRS, satellite tracking with Doppler over stock, so we'll worth a look. Just backup before trying anything. 
+In the footsteps of RA4FHE, additional developers have been busily creating custom firmware for the DM-32UV - in addition to FM and DMR, new digital modes have been added, these include: M17, P25, NXDN, Fusion and D-Star. Their all in beta development so not all features are available at the time of writing, suffice to say they add additional capabilities over stock, such as FM and DMR APRS and satellite tracking with Doppler compensation, so we'll worth a look. Just backup before trying anything. 
 
 The main protagonists as of November 2026:
 
