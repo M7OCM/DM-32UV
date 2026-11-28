@@ -5,7 +5,9 @@ Reset radio by first uploading a CPS file with allow reset selected and turn on 
 
 As of late 2025 DM32.01.01.047 or DM32.01.01.049 firmware has been appearing on newly sold radios.
 
-The bin files containing NRF and Fanti are sourced from Taiwan for the FT-399DMR/DM-32 [rowa.com.tw](https://www.rowa.com.tw/store/index.php?route=product/product&path=134&product_id=1731)
+The bin files containing NRF and Fanti were sourced from Taiwan for the FT-399DMR/DM-32 [rowa.com.tw](https://www.rowa.com.tw/store/index.php?route=product/product&path=134&product_id=1731)
+
+In September 2026: DM32_NRFB_050_20260529.bin started appearing on new hardware versions of the DM-32; serials starting 26DM32 can be an indicator, but is not a fool proof method to ID!
 
 ## Flash dump
 The zip file contains Open UV008 a program to extract firmware from the Baofeng DM-32UV (and obviously the Zastone UV008). Before running enter the ini file and amend the file location to your setup, save, exit.
