@@ -17,6 +17,8 @@ Common DM-32UV PCB revision only
 
 Note: later boards (2025 onwards) may well differ.
 
+Update: a new hardware version is in circulation which differs from the original. Seek advice (before modding custom firmware) if your DM-32 serial number starts with 26 - late summer (year 2026) models it would seem. Radio Foundrys Facebook (Private Group) has more info on that. I have two DM-32s that start with 26 but their confirmed old hardware (go figure). The stickers A6/DM and 96/ZXY indicate old hardware), if different it's likely new hardware running DM32.nn.nn.50 firmware designed especially for it.
+
 Recent case revisions: new display screen which has a small bezel border; earlier models had a wider bezel which blocked the edges of the display - good improvement Baofeng!
 
 - [CPS](https://github.com/M7OCM/DM-32UV/tree/CPS)
