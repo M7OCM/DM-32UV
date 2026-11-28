@@ -3,7 +3,7 @@ Archive of Baofeng CPS, firmware and software for the Baofeng DM-32UV DMR radio.
 
 It should be noted that the CPS is extremely buggy, even the latest, and the various firmware revisions are too, some features do not work.
 
-Latest firmware ends in 049 the digital record function is back and standard 50K CSV contacts. The previous Baofeng 'test' firmware 048 has no record function, however CSV contacts increased from 50K to 150K. The record function was removed to facilitate additional CSV memory in this version.
+Latest firmware for original hardware ends in 049 the digital record function is back and standard 50K CSV contacts. The previous Baofeng 'test' firmware 048 has no record function, however CSV contacts increased from 50K to 150K. The record function was removed to facilitate additional CSV memory in this version.
 
 There are many firmware versions I have not discovered and I am interested in hearing from anyone that can share early test firmware or CPS not listed herein.
 
@@ -17,7 +17,7 @@ Common DM-32UV PCB revision only
 
 Note: later boards (2025 onwards) may well differ.
 
-Update: a new hardware version is in circulation which differs from the original. Seek advice (before modding custom firmware) if your DM-32 serial number starts with 26 - late summer (year 2026) models it would seem. Radio Foundrys Facebook (Private Group) has more info on that. I have two DM-32s that start with 26 but their confirmed old hardware (go figure). The stickers A6/DM and 96/ZXY indicate old hardware), if different it's likely new hardware running DM32.nn.nn.50 firmware designed especially for it.
+Update: a new hardware version is in circulation which differs from the original. Seek advice (before modding custom firmware) if your DM-32 serial number starts with 26 - late summer (year 2026) models it would seem. Radio Foundrys Facebook (Private Group) has more info on that. I have two DM-32s that start with 26 but their confirmed old hardware (go figure). The stickers A6/DM and 96/ZXY indicate old hardware), if different it's likely new hardware running DM32.nn.nn.50 firmware designed especially for it. See Firmware files for the back up.
 
 Recent case revisions: new display screen which has a small bezel border; earlier models had a wider bezel which blocked the edges of the display - good improvement Baofeng!
 
