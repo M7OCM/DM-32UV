@@ -28,9 +28,9 @@ Recent case revisions: new display screen which has a small bezel border; earlie
 
 Many thanks to RA4FHE for his research, experimentation and [OpenDM32](http://infotex58.ru/forum/index.php?topic=1168.msg10585#msg10585)
 
-Numerous developers have been creating custom firmware for the DM-32UV, creating multi digital modes including M17, P25, NXDN, Fusion and D-Star. Their all in beta development so not all features are available, suffice to say they add additional capabilities over stock that is guaranteed. Just backup before trying any. 
+In the footsteps of RA4FHE, additional developers have been busily creating custom firmware for the DM-32UV - in addition to FM and DMR, new digital modes have been added, these include: M17, P25, NXDN, Fusion and D-Star. Their all in beta development so not all features are available at the time of writing, suffice to say they add additional capabilities such as FM and DMR APRS, satellite tracking with Doppler over stock, so we'll worth a look. Just backup before trying anything. 
 
-These are the main protagonists as of November 2026:
+The main protagonists as of November 2026:
 
 [OpenGD77](https://radio.xreflector.es/index.php/2026/07/06/opengd77-ya-incorpora-soporte-para-el-baofeng-dm-32/?fbclid=IwY2xjawS6_zFleHRuA2FlbQIxMABicmlkETFOWEJHaEdKZDFtSWQycGRIc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrguIhiQ-fHn_tswpKupBWT0pcD5_ufM5lB455ppj7whfVFvAsaMGEBQL2mv_aem_77rf-F2dDzfDY3ec4J8ajQ)
 
@@ -38,7 +38,7 @@ These are the main protagonists as of November 2026:
 
 [Radio Foundry](https://radiofoundry.org/)
 
-2027 is looking rather exciting.
+2027 is looking rather exciting!
 
 [Join the discussion](https://github.com/M7OCM/DM-32UV/discussions)
 
