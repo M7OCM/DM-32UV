@@ -28,7 +28,7 @@ Recent case revisions: new display screen which has a small bezel border; earlie
 - [Firmware Mods](https://github.com/M7OCM/DM-32UV/tree/Mods)
 - [Official Baofeng Downloads](https://github.com/M7OCM/DM-32UV/tree/Official-Baofeng-downloads)
 
-Many thanks to RA4FHE for his research, experimentation and [OpenDM32](http://infotex58.ru/forum/index.php?topic=1168.msg10585#msg10585)
+Many thanks to RA4FHE for his research, experimentation and [OpenDM32](http://infotex58.ru/)
 
 In the footsteps of RA4FHE, additional developers have been busily creating custom firmware for the DM-32UV - in addition to FM and DMR, new digital modes have been added, these include: M17, P25, NXDN, Fusion and D-Star. Their all in beta development so not all features are available at the time of writing, suffice to say they add additional capabilities over stock, such as FM and DMR APRS and satellite tracking with Doppler compensation, so well worth a look. Just backup before trying anything. 
 
