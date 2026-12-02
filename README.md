@@ -40,7 +40,7 @@ The main protagonists as of November 2026:
 
 [Radio Foundry](https://radiofoundry.org/)
 
-2027 is looking rather exciting!
+... plus a plethora of repo forks! 2027 is looking rather exciting!
 
 [Join the discussion](https://github.com/M7OCM/DM-32UV/discussions)
 
